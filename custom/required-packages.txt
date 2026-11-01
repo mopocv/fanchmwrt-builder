@@ -12,7 +12,11 @@ kmod-iwlwifi
 iwlwifi-firmware-ax201
 iwlwifi-firmware-ax101
 luci-app-firewall
+kmod-nft-fullcone
+kmod-shortcut-fe
 luci-app-fwx-feature
+luci-app-fwx-fastnat
+luci-app-fwx-firewall
 luci-app-fwx-app-center
 luci-app-fwx-appfilter
 luci-app-fwx-dashboard
@@ -34,6 +38,8 @@ luci-i18n-fwx-appfilter-zh-cn
 luci-i18n-fwx-dashboard-zh-cn
 luci-i18n-fwx-dashboard-setting-zh-cn
 luci-i18n-fwx-feature-zh-cn
+luci-i18n-fwx-fastnat-zh-cn
+luci-i18n-fwx-firewall-zh-cn
 luci-i18n-fwx-mac-blacklist-zh-cn
 luci-i18n-fwx-macfilter-zh-cn
 luci-i18n-fwx-network-zh-cn
